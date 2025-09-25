@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.bg {
+    background-color: black;
+    width: 100%;
+    height: 20vh;
+    display: flex;
+
+}
+
+.progrs {
+    color: white;
+    padding-left: 9rem;
+    padding-top: 0, 3rem;
+    font-size: 4rem;
+    font-family: sans-serif;
+    width: 5%;
+}
+
+.compny {
+    color: rgb(135, 133, 133);
+    padding-top: 4.5rem;
+    padding-left: 0.2rem;
+}
+
+.nav-bar {
+    color: white;
+    list-style-type: none;
+    display: flex;
+
+    width: 30%;
+    gap: 4rem;
+    font-family: sans-serif;
+    font-weight: 900;
+    padding-top: 2rem;
+
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.home {
+    text-decoration: none;
+    color: white;
+
+}
+
+.fa-house {
+    color: white;
+    padding-left: 1rem;
+
+}
+
+.fa-pen {
+    color: white;
+    padding-left: 1rem;
+}
+
+.fa-file-lines {
+    color: white;
+    padding-left: 2rem;
+}
+
+.fa-gear {
+    color: white;
+    padding-left: 2rem;
+}
+
+.fa-envelope {
+    color: white;
+    padding-left: 2rem;
+}
+
+.bg-img {
+    background-image: url(../media/greenery-mildew-bv7dbk5a6pk7wiuc.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 70vh;
+}
+
+.flex-centr {
+    display: flex;
+    justify-content: center;
+    margin-left: 9rem;
+}
+
+.our {
+    color: white;
+    font-size: 2rem;
+    font-family: sans-serif;
+
+}
+
+.markt {
+    color: white;
+    font-family: sans-serif;
+    font-size: 4rem;
+    padding-left: 1rem;
+    width: 1%;
+}
+
+.progrm {
+    color: white;
+    padding-top: 3.5rem;
+    font-size: 4.9rem;
+    width: 0.5%;
+}
+
+.open {
+
+    color: white;
+    padding-top: 6rem;
+    font-size: 2rem;
+    position: relative;
+    right: 8rem;
+}
+
+.great {
+    color: white;
+    padding-top: 9rem;
+    font-family: sans-serif;
+    font-size: 3rem;
+}
+
+.pers {
+    color: white;
+    padding-top: 9.5rem;
+    font-family: sans-serif;
+    font-size: 3.5rem;
+    padding-left: 5px;
+}
+.circle{
+    background-color: green;
+ width: 60px;
+ height: 60px;
+ border-radius: 60%;
+ text-align: center;
+ align-content: center;
+ color: white;
+ font-size: 2rem;
+ font-weight: 900;
+
+}
+.circle-flex{
+    display: flex;
+ 
+   
+}
+.planing{
+    width: 5%;
+line-height: 1;
+padding-left: 1rem;
+}
+.width{
+    width: 85%;
+    padding-left: 1rem;
+    padding-top: 1rem;
+}
+.flex-last{
+    display: flex;
+  width: 80%;
+  margin: 3rem 10rem ;
+}
+.btn{
+    font-family: sans-serif;
+    font-weight: 700;
+    text-decoration: underline;
+    color: green;
+    cursor: pointer;
+    padding-left: 1rem;
+}
+.flex-end{
+    display: flex;
+}
+.dear{
+    font-family: sans-serif;
+    margin: 0px 11rem;
+}
+.testi{
+  margin-left: 24.5rem;
+}
+.img{
+    width: 20%;
+    height: 40vh;
+    margin: 2rem 0 0 11rem;
+
+}
+.flex-div{
+    display: flex;
+
+}
+.lorem{
+    font-family: sans-serif;
+    width: 63%;
+    padding-left: 3rem;
+ padding-top: 1rem;
+ font-weight: 800;
+
+}
+.wdth{
+    width: 90%;
+    padding-top: 1rem;
+}
+.bg-color{
+    background-color: rgb(224, 224, 230);
+    width: 40%;
+    height: 30vh;
+text-align: center;
+align-content: center;
+position: relative;
+right: 7rem;
+margin: 1.3rem 0 0 0;
+}
+.footr{
+    background-color: black;
+    width: 100%;
+    height: 40vh;
+    margin: 3rem 0 0 0;
+}
+.list{
+    color: white;
+    display: flex;
+    list-style-type: none;
+    font-family: sans-serif;
+    font-weight: 800;
+    justify-content: space-evenly;
+    padding-top: 4rem;
+}
+::-webkit-scrollbar{
+    width: 13px;
+
+}
+
+::-webkit-scrollbar-thumb{
+ background: linear-gradient(red,blue,rgb(223, 12, 93));
+ border-radius: 12px;
+}
+.loremip{
+    color: white;
+}
+.why{
+    color: white;
+    font-size: 3rem;
+}
+.flx{
+    color: white;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 1rem;
+    font-size: 3rem;
+    font-weight: 800;
+}
+.dot-pra{
+    color: white;
+    display: flex;
+   gap: 7.4rem;
+   padding-left: 9rem;
+}
